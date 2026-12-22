@@ -21,11 +21,15 @@
 curl -fsSL https://oneshell.sh/install.sh | bash
 ```
 
-Or install with Homebrew:
+Or install with Homebrew or `cargo-binstall`:
 
 ```sh
 brew tap oneshell-sh/tap
 brew install osh
+
+# or with cargo-binstall
+cargo binstall osh
+osh install-shims
 ```
 
 Try `osh zsh` first without modifying `/bin` or your existing shells. To set it as your default login shell, register the dialect shim (`.../libexec/osh/zsh` or `.../libexec/osh/bash`) in `/etc/shells` and run `chsh -s` (never bare `osh`). Pass `--uninstall` to the installer script or run `brew uninstall osh` to remove cleanly.
