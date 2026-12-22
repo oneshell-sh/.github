@@ -21,7 +21,14 @@
 curl -fsSL https://oneshell.sh/install.sh | bash
 ```
 
-Try `osh zsh` first without modifying `/bin` or your existing shells. Pass `--uninstall` to remove the binary and symlinks cleanly.
+Or install with Homebrew:
+
+```sh
+brew tap oneshell-sh/tap
+brew install osh
+```
+
+Try `osh zsh` first without modifying `/bin` or your existing shells. To set it as your default login shell, register the dialect shim (`.../libexec/osh/zsh` or `.../libexec/osh/bash`) in `/etc/shells` and run `chsh -s` (never bare `osh`). Pass `--uninstall` to the installer script or run `brew uninstall osh` to remove cleanly.
 
 ## Repositories
 
@@ -30,6 +37,7 @@ Try `osh zsh` first without modifying `/bin` or your existing shells. Pass `--un
 | [oneshell-sh/osh](https://github.com/oneshell-sh/osh) | Multicall Rust shell (`zsh`, `bash`, `rbash`, `sh`, `dash`) with ZLE, completion, and Forge JIT |
 | [oneshell-sh/forge](https://github.com/oneshell-sh/forge) | Lightweight Tier-2 JIT compiler backend (`osh-forge-*`) with zero LLVM runtime dependency |
 | [oneshell-sh/website](https://github.com/oneshell-sh/website) | Source for [oneshell.sh](https://oneshell.sh), benchmarks, docs, and installer script |
+| [oneshell-sh/homebrew-tap](https://github.com/oneshell-sh/homebrew-tap) | Official Homebrew tap (`brew tap oneshell-sh/tap && brew install osh`) |
 
 ## Highlights
 
