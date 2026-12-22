@@ -27,12 +27,12 @@ Or install with Homebrew or `cargo-binstall`:
 brew tap oneshell-sh/tap
 brew install osh
 
-# or with cargo-binstall
+# or with cargo-binstall (installs to ~/.cargo/bin/osh; shims go to ~/.cargo/libexec/osh)
 cargo binstall osh
 osh install-shims
 ```
 
-Try `osh zsh` first without modifying `/bin` or your existing shells. To set it as your default login shell, register the dialect shim (`.../libexec/osh/zsh` or `.../libexec/osh/bash`) in `/etc/shells` and run `chsh -s` (never bare `osh`). Pass `--uninstall` to the installer script or run `brew uninstall osh` to remove cleanly.
+Try `osh zsh` first without modifying `/bin` or your existing shells. Run `osh shims-dir` to see the active shims directory (`~/.local/libexec/osh`, `~/.cargo/libexec/osh`, or `$(brew --prefix)/opt/osh/libexec/osh`). To set it as your default login shell, register the dialect shim (`.../libexec/osh/zsh` or `.../libexec/osh/bash`) in `/etc/shells` and run `chsh -s` (never bare `osh`). Revert `chsh` first before uninstalling (`--uninstall` or `brew uninstall osh`).
 
 ## Repositories
 
@@ -46,7 +46,7 @@ Try `osh zsh` first without modifying `/bin` or your existing shells. To set it 
 ## Highlights
 
 - **Speed (warm default JIT, Ryzen 7 8845HS):** up to **129x** faster than Zsh 5.9.3 on function calls, **95x** faster than Bash 5.3 on arithmetic loops, and **2.09x** faster on live `zsh-syntax-highlighting`.
-- **Compatibility:** `1,454 / 1,454` Zsh 5.9.3 differential suite (`main`), `86 / 86` GNU Bash 5.3 official suite, and 26 built-in standard Zsh modules.
+- **Compatibility:** `1,454 / 1,454` Zsh 5.9.3 differential suite, `86 / 86` GNU Bash 5.3 official suite, and 26 built-in standard Zsh modules.
 - **License:** dual-licensed under `MIT OR Apache-2.0`.
 
 ## Brand assets
