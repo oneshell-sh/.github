@@ -12,7 +12,8 @@
 <p align="center">
   <a href="https://oneshell.sh">Website</a> ·
   <a href="https://oneshell.sh/benchmarks">Benchmarks</a> ·
-  <a href="https://oneshell.sh/docs">Documentation</a>
+  <a href="https://oneshell.sh/docs">Documentation</a> ·
+  <a href="https://oneshell.sh/setup.md">Agent Setup</a>
 </p>
 
 ## Install
@@ -32,7 +33,7 @@ cargo binstall osh
 osh install-shims
 ```
 
-Try `osh zsh` first without modifying `/bin` or your existing shells. Run `osh shims-dir` to see the active shims directory (`~/.local/libexec/osh`, `~/.cargo/libexec/osh`, or `$(brew --prefix)/opt/osh/libexec/osh`). To set it as your default login shell, register the dialect shim (`.../libexec/osh/zsh` or `.../libexec/osh/bash`) in `/etc/shells` and run `chsh -s` (never bare `osh`). Revert `chsh` first before uninstalling (`--uninstall` or `brew uninstall osh`).
+Try `osh zsh` first without modifying `/bin` or your existing shells. Run `osh shims-dir` to see the active shims directory (`~/.local/libexec/osh`, `~/.cargo/libexec/osh`, or `$(brew --prefix)/opt/osh/libexec/osh`). To set it as your default login shell, register the dialect shim (`.../libexec/osh/zsh` or `.../libexec/osh/bash`) in `/etc/shells` and run `chsh -s` (never bare `osh`). Revert `chsh` to a system shell (lookup with `PATH=/usr/bin:/bin`) before uninstalling (`--uninstall` or `brew uninstall osh`); see the [Agent Setup Runbook](https://oneshell.sh/setup.md) for guided setup and rollback.
 
 ## Repositories
 
