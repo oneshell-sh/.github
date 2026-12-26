@@ -1,0 +1,59 @@
+name: Bug report
+description: Report a crash, hang, rendering issue, or incorrect behavior in osh or osh-blood.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Include exact version and `osh doctor` output so the issue can be reproduced quickly.
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options:
+        - osh (Rust stable)
+        - osh-blood (Blood alpha)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version output
+      description: Output of `osh --version` (or `~/.local/opt/osh-blood/bin/osh --version`).
+      placeholder: osh 0.1.3 ...
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: OS, architecture, and terminal
+      placeholder: Linux x86-64 (Ubuntu 24.04), Ghostty 1.x / tmux 3.5a
+    validations:
+      required: true
+  - type: dropdown
+    id: no-jit
+    attributes:
+      label: Does `OSH_NO_JIT=1` change the behavior?
+      options:
+        - Not tested
+        - No, same failure with OSH_NO_JIT=1
+        - Yes, works with OSH_NO_JIT=1
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Smallest command, script, or dotfile snippet that reproduces the bug.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected-actual
+    attributes:
+      label: Expected vs actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: "`osh doctor` output (optional)"
+      render: text

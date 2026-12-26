@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Docs and FAQ
+    url: https://oneshell.sh/docs#faq
+    about: Install flags, safe rollback, known gaps, and common questions.
+  - name: Benchmarks
+    url: https://oneshell.sh/benchmarks
+    about: Methodology, plugin comparisons, and paired self-check commands.
+  - name: Engineering blog
+    url: https://oneshell.sh/blog
+    about: Release notes, JIT architecture, formal verification, and Blood Edition.
+  - name: GitHub Discussions
+    url: https://github.com/oneshell-sh/osh/discussions
+    about: Ask dotfile, prompt, or setup questions before opening a bug report.

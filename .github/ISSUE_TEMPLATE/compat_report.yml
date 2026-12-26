@@ -1,0 +1,52 @@
+name: Compatibility report
+description: Report a behavioral difference vs Zsh 5.9.3, GNU Bash 5.3, POSIX sh, dash, or an upstream plugin.
+labels: ["compatibility"]
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options:
+        - osh (Rust stable)
+        - osh-blood (Blood alpha)
+    validations:
+      required: true
+  - type: dropdown
+    id: dialect
+    attributes:
+      label: Dialect
+      options:
+        - zsh
+        - bash
+        - sh (POSIX)
+        - dash
+    validations:
+      required: true
+  - type: input
+    id: native-version
+    attributes:
+      label: Native shell and plugin version
+      placeholder: zsh 5.9.3, Oh My Zsh commit ..., Powerlevel10k v1.20.0
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal script or plugin config
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: native-output
+    attributes:
+      label: Output and exit status in native shell
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: osh-output
+    attributes:
+      label: Output and exit status in osh
+      render: text
+    validations:
+      required: true
