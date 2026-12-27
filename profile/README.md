@@ -34,6 +34,10 @@ curl -fsSL https://oneshell.sh/install.sh | bash
 
 Homebrew, `cargo-binstall`, and safe login-shell switching live in [`oneshell-sh/osh`](https://github.com/oneshell-sh/osh) and [setup.md](https://oneshell.sh/setup.md).
 
+## Native MCP server
+
+`osh mcp [zsh|bash|sh|dash]` runs a built-in stdio JSON-RPC 2.0 MCP server (`2025-03-26` / `2024-11-05`) with four lazily forked resident shell workers (`bash`, `zsh`, `sh`, `dash`) and 8 tools (`inspect`, `exec`, `snapshot`, `restore`, `state`, `snapshots`, `reset`, `job`). Zero Python wrapper, zero Tokio or LLVM runtime. See the [MCP server docs](https://oneshell.sh/docs#mcp) and [`docs/agent.md`](https://github.com/oneshell-sh/osh/blob/main/docs/agent.md).
+
 ## Repositories
 
 | Repository | Purpose |
