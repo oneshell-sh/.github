@@ -42,8 +42,8 @@ Homebrew, `cargo-binstall`, and safe login-shell switching live in [`oneshell-sh
 
 | Repository | Purpose |
 | --- | --- |
-| [oneshell-sh/osh](https://github.com/oneshell-sh/osh) | Stable Rust multicall shell (`zsh`, `bash`, `rbash`, `sh`, `dash`) with ZLE, completion, and Forge JIT (`v0.1.7`) |
-| [oneshell-sh/osh-blood](https://github.com/oneshell-sh/osh-blood) | Experimental Blood `v0.0.28` rewrite (`v0.1.0-alpha.7`, `9.06 MiB` LTO binary, pure-Blood x86-64/ARM64 OSR JIT; not for login shells) |
+| [oneshell-sh/osh](https://github.com/oneshell-sh/osh) | Stable Rust multicall shell (`zsh`, `bash`, `rbash`, `sh`, `dash`) with ZLE, completion, and Forge JIT (`v0.1.8`) |
+| [oneshell-sh/osh-blood](https://github.com/oneshell-sh/osh-blood) | Experimental Blood `v0.0.28` rewrite (`v0.1.0-alpha.8`, `9.06 MiB` LTO binary, pure-Blood x86-64/ARM64 OSR JIT; not for login shells) |
 | [oneshell-sh/homebrew-tap](https://github.com/oneshell-sh/homebrew-tap) | Official Homebrew tap (`brew tap oneshell-sh/tap && brew trust oneshell-sh/tap && brew install osh`) |
 | [oneshell-sh/website](https://github.com/oneshell-sh/website) | Source for [oneshell.sh](https://oneshell.sh), benchmarks, docs, blog, RSS, and GEO endpoints |
 | [oneshell-sh/forge](https://github.com/oneshell-sh/forge) | Fork of [0xtlt/forge](https://github.com/0xtlt/forge) providing the Tier-2 JIT backend crates (`osh-forge-*`) for `osh` |
